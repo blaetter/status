@@ -1,0 +1,93 @@
+{
+  "generated": "2027-01-02T20:30:48Z",
+  "links": {
+    "updown": "https://updown.io/checks",
+    "healthchecks": "https://healthchecks.io/"
+  },
+  "websites": [
+    {
+      "name": "Blätter Homepage",
+      "up": true,
+      "ssl_days": 86
+    },
+    {
+      "name": "Suche",
+      "up": true,
+      "ssl_days": 86
+    },
+    {
+      "name": "Blätter Umfrage (LimeSurvey)",
+      "up": true,
+      "ssl_days": 65
+    },
+    {
+      "name": "ePub-Download",
+      "up": true,
+      "ssl_days": 45
+    },
+    {
+      "name": "Blätter Stats (Matomo)",
+      "up": true,
+      "ssl_days": 78
+    },
+    {
+      "name": "Redirect Homepage (Blätter)",
+      "up": true,
+      "ssl_days": 86
+    },
+    {
+      "name": "Redirect Homepage (insel-der-vernunft.de)",
+      "up": true,
+      "ssl_days": 71
+    }
+  ],
+  "servers": [
+    {
+      "name": "Live-Server",
+      "status": "up",
+      "last_ping": "2027-01-02T20:30:03+00:00"
+    },
+    {
+      "name": "Statistik-Server",
+      "status": "up",
+      "last_ping": "2027-01-02T20:30:00+00:00"
+    },
+    {
+      "name": "Stage-Server",
+      "status": "up",
+      "last_ping": "2027-01-02T20:30:01+00:00"
+    }
+  ],
+  "backups": [
+    {
+      "name": "Live-Server: Datenbank",
+      "status": "up",
+      "last_ping": "2027-01-02T00:31:45+00:00"
+    },
+    {
+      "name": "Live-Server: Dateien",
+      "status": "up",
+      "last_ping": "2027-01-02T20:16:10+00:00"
+    },
+    {
+      "name": "Live-Server: Prüfung",
+      "status": "up",
+      "last_ping": "2026-12-27T03:30:24+00:00"
+    },
+    {
+      "name": "Statistik-Server: Datenbank",
+      "status": "up",
+      "last_ping": "2027-01-02T00:37:26+00:00"
+    },
+    {
+      "name": "Statistik-Server: Dateien",
+      "status": "up",
+      "last_ping": "2027-01-02T20:15:18+00:00"
+    },
+    {
+      "name": "Statistik-Server: Prüfung",
+      "status": "up",
+      "last_ping": "2026-12-27T03:22:33+00:00"
+    }
+  ]
+}
